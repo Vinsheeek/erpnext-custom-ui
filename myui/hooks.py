@@ -1,7 +1,7 @@
 app_name = "myui"
 app_title = "MotherMeta"
 app_publisher = "Vinshee"
-app_description = "Custom ERP Setup"
+app_description = "Custom ERP Setup "
 app_email = "kulshreshthavinshee@gmail.com"
 app_license = "bsl-1.0"
 

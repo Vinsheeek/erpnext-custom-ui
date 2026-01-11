@@ -3,7 +3,7 @@ name = "myui"
 authors = [
     { name = "Vinshee", email = "kulshreshthavinshee@gmail.com"}
 ]
-description = "Custom ERP Setup"
+description = "Custom ERP Setup "
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
