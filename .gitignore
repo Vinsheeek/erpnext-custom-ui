@@ -5,3 +5,10 @@
 tags
 node_modules
 __pycache__
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+build/
+.DS_Store

@@ -1,0 +1,25 @@
+/* ===== Custom UI Theme ===== */
+
+body {
+    background: #f4f6fb;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar {
+    background: #111827 !important;
+}
+
+.navbar a {
+    color: white !important;
+}
+
+.login-wrapper {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.login-card {
+    border-radius: 12px;
+    box-shadow: 0px 10px 40px rgba(0,0,0,0.15);
+}
